@@ -12,6 +12,7 @@
 - Your own font, mouse cursor and click sound
 - Visual effects, cards and sections
 - Live updates: changes you save show up on open pages right away
+- The Last.fm card is gone: Last.fm moved its API behind Pro, so we had to remove it. Last.fm still works as a normal link.
 
 ### Links
 - Real brand icons for all the big platforms: Discord, Instagram, X, TikTok, YouTube, Twitch, Spotify, GitHub, Steam, Roblox and more
