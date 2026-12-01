@@ -18,5 +18,5 @@
 ### Changelog
 - New **Changelog** card in the top left of your dashboard. Hover it, then click for everything that changed.
 - Not signed in? You find it on the home page and in the footer, and it has its own page at `/changelog`.
-- The list is written in one file on GitHub, so it is always up to date.
+- The list is written in one file on [GitHub](https://github.com/wyatf/wya.tf), so it is always up to date.
 - View the Changelog on GitHub: [Changelog on GitHub](https://github.com/wyatf/wya.tf)
