@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.2.1 Beta | 2026-12-02 | update
+
+> Your badges can now look the way you want. Pick another **icon** for a badge in [Customize → Badges](https://wya.tf/dashboard/customize#badges). Plus: two-factor authentication is now complete.
+
+### Badge icons
+- Some badges now come with several icons to choose from
+- Under the badge there is a new **Choose icon** section that opens and closes
+- Every icon has a **live preview**, big and small, exactly like it looks on your page. Animated icons move in the preview too
+- One click picks an icon, **Default** brings the normal one back
+- Your pick shows on your page next to your name, in the badge card, in the badge window and next to your name in comments
+- **Verified** has five new icons: Animated verified, Roblox check mark, White verified, Cyan verified and Purple verified
+
+### Two-factor authentication
+- **2FA is now complete.** Before, the second step only protected a few important things and was kept minimal
+- It now covers your whole account, so your authenticator app and backup codes protect every sign-in and every sensitive change
+
+### Improvements
+- Badge pictures are smaller and load faster
+
+> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
 ## 1.2.0 Beta | 2026-12-02 | update
 
 > wya.tf now has its own **address book**: files, a public API and a live status page, each on its own subdomain. Plus a Discord status bot and real emails from wya.tf. Check it out at [status.wya.tf](https://status.wya.tf).
