@@ -1,5 +1,40 @@
 # Changelog
 
+## 1.1.1 Beta | 2026-12-02 | update
+
+> Your visitors can finally talk back. Every page now has a **comment window**, plus likes and dislikes. Turn them on in [Customize → Likes & comments](https://wya.tf/dashboard/customize#feedback).
+
+### Comments
+- New comment window in one corner of your page, opens upwards or downwards from the button
+- Reply to comments, with **Show / Hide replies** so long threads stay tidy
+- Heart a comment to show some love
+- Sort by **Newest first**, **Oldest first** or **Most liked**
+- Pin one comment to the top of your page
+- Edit your own comments after posting
+- Badges show next to names, the same ones the person shows on their own page
+- Only you and the wya.tf owner can pin comments or delete other people's. Everyone can delete their own
+- Only signed-in people can comment, with a limit of 280 characters and a short cooldown against spam
+- If your music player sits in the same corner, the comments move to the next free one
+
+### Feedback
+- **Like and dislike** buttons in the footer of your page
+- Press the same button again to take your vote back
+- You can't rate your own page
+- Switch likes and comments on or off separately
+
+### Display name
+- New **Hide display name** option: only your @handle shows on your page
+- Your badges then sit cleanly above the handle
+
+### Improvements
+- Comments and reactions stay hidden on private or banned pages
+- Comment window is mobile friendly and respects reduced motion
+
+### Bug fixes
+- Fixed pinning and deleting comments being possible for team ranks on pages that aren't theirs
+
+> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
 ## 1.1.0 Beta | 2026-12-02 | update
 
 > Tags are now **skills**. Show off your tech stack on your profile with [skills](https://wya.tf/dashboard/customize#badges).
