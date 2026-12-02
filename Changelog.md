@@ -1,5 +1,50 @@
 # Changelog
 
+## 1.2.0 Beta | 2026-12-02 | update
+
+> wya.tf now has its own **address book**: files, a public API and a live status page, each on its own subdomain. Plus a Discord status bot and real emails from wya.tf. Check it out at [status.wya.tf](https://status.wya.tf).
+
+### Subdomains
+- **cdn.wya.tf** serves files: pictures, fonts, cursors, music, backdrops and the site's own CSS and JS
+- New uploads get a `cdn.wya.tf` address, and every old `wya.tf/media/...` link keeps working
+- Files are cached hard and can be used from any website, so they load fast everywhere
+- **api.wya.tf** is a free, read-only public API: `/v1/status`, `/v1/changelog` and `/v1/leaderboard`, plus `/v1/ping` to check it is alive
+- No key needed. Answers are cached for a few seconds and limited per visitor, so please be kind
+- **status.wya.tf** shows live whether wya.tf, the database, uploads, Discord and the other parts are up
+- The status page updates itself while it is open, no reload needed
+- **help.wya.tf** is the Help Center on its own address, old links forward there
+
+### Status bot
+- A Discord bot keeps **one live status card** in the status channel and edits it every minute, in the same colors and wording as the status page
+- When something goes down, the bot posts an alert and pings everyone
+- When the service is back, the bot replies to both alerts with a short "fixed" message that pings nobody
+- A single failed check is ignored: an alert only comes after two in a row, so no false alarms
+
+### Emails from wya.tf
+- wya.tf now sends its own emails from **no-reply@wya.tf**, in the black and blue wya.tf design with the full logo
+- Replies land in **contact@wya.tf**, copyright and legal questions go to **legal@wya.tf**
+- **Security:** new sign-in on an unknown device, password changed, authenticator app on or off, passkey added or removed, new backup codes
+- **Moderation:** suspension, warning, appeal accepted or denied, suspension lifted
+- **Account:** welcome mail, verification approved or rejected, address changed, Discord or Yapin’ connected or disconnected, and a goodbye mail when an account is deleted
+- Sign-up, recovery and confirmation codes use the same design
+- Flood protection: the same mail never goes out twice within 10 minutes, and nobody gets more than 12 mails an hour
+- Contact, Help, Copyright and Imprint pages now show the new addresses
+
+### Account
+- **Change your email address** in [Settings → Account](https://wya.tf/dashboard/settings#account). Enter your password and the new address, then confirm with a 6-digit code we send to the new one
+- Your old address gets a warning mail, your other devices are signed out and the change shows in your security log
+- **Download your data**: your account, links, aliases and page settings as one JSON file
+
+### Improvements
+- The logo in emails now loads reliably: one picture with the full logo, served from `cdn.wya.tf`
+- Email logos stay sharp on high resolution screens
+- Sign-in and security mails say which device was used
+
+### Bug fixes
+- Fixed the email logo not showing in some mail apps
+
+> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
 ## 1.1.1 Beta | 2026-12-02 | update
 
 > Your visitors can finally talk back. Every page now has a **comment window**, plus likes and dislikes. Turn them on in [Customize → Likes & comments](https://wya.tf/dashboard/customize#feedback).
