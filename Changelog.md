@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.1.0 Beta | 2026-12-02 | update
+
+> Tags are now **skills**. Show off your tech stack on your profile with [skills](https://wya.tf/dashboard/customize#badges).
+
+### Skills
+- **203 developer skills** with official logos and brand colors, from React and Python to Docker and Unity
+- Sorted into 9 categories: Web, Languages, Backend, Data, AI, DevOps, Apps, Game dev & design and Tools
+- Search across all categories at once
+- Pick up to 10 skills; each one opens its official website
+- Missing from the list? Add your own with a custom name and any icon from Iconify
+
+### Improvements
+- Skill logos now load reliably, even on servers with a read-only disk
+- The skill picker shows its categories as clean sections, like the link picker
+
+### Bug fixes
+- Fixed the layout of the music card inside the profile card
+- Fixed the scrolling frame on the alias tab when you only have one alias
+- Fixed leave and arrival messages being sent twice on Discord
+- Fixed custom labels on links not working
+
+> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
 ## 1.0.0 Beta | 2026-12-01 | release
 
 **wya.tf is live.** The first public beta of your free link in bio: one clean page for all your socials at `wya.tf/you`. No plans, no ads, no card.
