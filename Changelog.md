@@ -1,6 +1,68 @@
 # Changelog
 
-## 1.2.1 Beta | 2026-12-02 | update
+## 1.1.5 Beta | 2026-12-03 | update
+
+> Cards got a big upgrade: a new **card picker** with search, a **live preview** and two looks for every card. Plus promo codes, a calmer status bot, a cleaner Help Center and a new footer. Try it in [Customize → Cards](https://wya.tf/dashboard/customize#cards).
+
+### Cards
+- New **card picker** with a search field and categories like Video & Streaming, Gaming, Communities and More
+- Cards you already have on your page are greyed out
+- Pick a card, enter your link or username and see a **live preview** before you save
+
+![The new card picker](/assets/cards.png)
+
+- Every card now has two looks: **Small** (picture, name and one line) and **More details** (followers, posts, live status and more)
+- The preview shows both looks exactly like they appear on your page
+
+![Live preview of a card](/assets/preview-card.png)
+
+- New cards: **itch.io**, **Letterboxd** and **Website** (favicon, title and description of your site)
+- Cards that can't load data fall back to a simple card with logo and name
+- Card data is cached for a short time, so your page stays fast
+
+### Promo codes
+- New site: [promo.wya.tf](https://promo.wya.tf). Sign in with your wya.tf account and redeem a code
+- Codes can give **alias tokens**, **badges**, **profile views** or a Discord role
+- Every code can be used once per account
+- New codes appear as a card in the Discord server and show how many uses are left
+
+### Badges
+- New **Developer** badge icons: Green, Blue and C developer. Pick them under [Customize → Badges](https://wya.tf/dashboard/customize#badges)
+
+### New footer
+- The footer is smaller and cleaner: logo, a **System Status** button that opens [status.wya.tf](https://status.wya.tf), and four columns (General, Resources, Contact, Legal)
+- New links for Leaderboard, Changelog, Giveaways and **Redeem code**
+
+![The new footer](/assets/new-footer.png)
+
+### Help Center and legal pages
+- [help.wya.tf](https://help.wya.tf) has been rewritten: **24 articles** with up-to-date info
+- New articles: **Sections**, **Comments**, **Notifications**, **Promo codes** and **API**
+- Updated articles: Password (change your email and download your data), Security, Music uploads, Cards, Badges and Troubleshooting
+- **Terms, Privacy, Copyright, Guidelines, Imprint and Contact** now live on [legal.wya.tf](https://legal.wya.tf), in the same style as the Help Center
+- Old links like `wya.tf/l/terms` and `wya.tf/h/center` forward to the new addresses automatically
+- The leaderboard moved to [wya.tf/leaderboard](https://wya.tf/leaderboard)
+
+### Sign-in on subdomains
+- You can now stay signed in on **help.**, **legal.**, **status.**, **promo.** and the other wya.tf subdomains
+- **Important:** if you are signed in already, **sign out normally on wya.tf and sign in again**. After that, you are signed in on all subdomains too
+
+### Status bot
+- The Discord status bot is much quieter: all services that go down at the same time now share **one report** instead of one message each
+- The report updates itself when services come back, and ends with one short "Fixed" message
+- Fewer false alarms: an alert now needs three failed checks in a row, and none are sent right after an update
+- `@everyone` is only used for a major outage, at most once an hour
+
+### Changelog
+- **Pictures in the changelog**: screenshots now show up here and in the dashboard window. Click a picture to open it in full size
+
+### Bug fixes
+- Fixed aliases that were given to you by the team using up one of your alias tokens
+- Fixed some card pictures not loading
+
+> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
+## 1.1.2 Beta | 2026-12-02 | update
 
 > Your badges can now look the way you want. Pick another **icon** for a badge in [Customize → Badges](https://wya.tf/dashboard/customize#badges). Plus: two-factor authentication is now complete.
 
@@ -21,7 +83,7 @@
 
 > Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
 
-## 1.2.0 Beta | 2026-12-02 | update
+## 1.1.1 Beta | 2026-12-02 | update
 
 > wya.tf now has its own **address book**: files, a public API and a live status page, each on its own subdomain. Plus a Discord status bot and real emails from wya.tf. Check it out at [status.wya.tf](https://status.wya.tf).
 
@@ -66,7 +128,7 @@
 
 > Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
 
-## 1.1.1 Beta | 2026-12-02 | update
+## 1.1.0 Beta | 2026-12-02 | update
 
 > Your visitors can finally talk back. Every page now has a **comment window**, plus likes and dislikes. Turn them on in [Customize → Likes & comments](https://wya.tf/dashboard/customize#feedback).
 
@@ -101,7 +163,7 @@
 
 > Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
 
-## 1.1.0 Beta | 2026-12-02 | update
+## 1.0.0 Beta | 2026-12-02 | update
 
 > Tags are now **skills**. Show off your tech stack on your profile with [skills](https://wya.tf/dashboard/customize#badges).
 
@@ -124,7 +186,7 @@
 
 > Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
 
-## 1.0.0 Beta | 2026-12-01 | release
+## 0.9.0 Beta | 2026-12-01 | release
 
 **wya.tf is live.** The first public beta of your free link in bio: one clean page for all your socials at `wya.tf/you`. No plans, no ads, no card.
 
