@@ -1,5 +1,44 @@
 # Changelog
 
+## 2.1.0 | 2026-12-06 | update
+
+> **Christmas Event 2026 is here.** For the first time, wya.tf has a seasonal event: a winter look across the site, an advent calendar with 24 doors and a mythic badge that can only be claimed this year.
+> **[Open the event](https://wya.tf/winterevent)**
+
+### Christmas Event 2026
+This is our very first event, and we wanted it to feel like more than a bit of snow on top of the site. It has its own page, which you can reach through **Event** in the navbar or **Winter event** in your dashboard sidebar. There you'll find the badge, the calendar and a countdown to the next door. You can look around without an account, but you need to be signed in to claim anything.
+
+### Advent calendar
+A new door unlocks every night at midnight (German time) from December 1 to December 24. Behind the doors you may find alias tokens, name effects, avatar frames, backgrounds, cursors and more. We won't tell you which door holds what, so you'll have to open them yourself. Door 24 keeps something special for the end.
+
+- **Missed a day?** No problem. All earlier doors stay open until **December 24, 23:59**
+- **Yours to keep:** everything you unlock stays on your account after the event has ended
+- **Works on your aliases:** unlocked cosmetics can be used on your main page and on your alias pages
+- **Easy to equip:** once unlocked, an item shows up in the editor, ready to use
+
+### Christmas 2026 badge
+To mark the first event on wya.tf, we made a badge with the rarity **Mythic**: an icy blue snowflake that shows next to your name. Claiming it takes a single click, either on the event page or in the editor under **Badges**. It is available until **December 31, 23:59** (German time). After that it can no longer be claimed, but if you have it, it stays yours.
+
+If your Discord account is linked to wya.tf and you have claimed the badge, you also receive a matching role on our Discord server. The order doesn't matter, so linking Discord later works too.
+
+### Winter look
+Snow now falls across the public pages, string lights hang below the navbar and the footer is covered in a soft snowdrift. We kept it away from the places where it could get in your way: your **public profile looks exactly the way you designed it**, and the dashboard stays as clean as before. If you'd rather have no snow, you can switch it off in the footer. If your device is set to reduce motion, there is no snowfall.
+
+### Notifications
+The notification bell now tells you much more about what's happening on your page.
+
+- **Comments and replies:** see who commented on your page or answered you
+- **Hearts and pins:** know when a comment of yours gets a heart or is pinned
+- **Page likes:** these stay **anonymous** and are bundled together, so your bell doesn't fill up. Dislikes never send a notification
+- **Rewards and reminders:** get a confirmation for new rewards and a hint when a new door is waiting
+
+New notifications also come with a short, quiet sound. In your notification preferences you can change the volume, test it, turn it off completely or disable single categories. Everything stays inside the bell, and none of these new notifications are sent by email.
+
+### Leaderboard
+The leaderboard now shows exactly **10 places per page**, with the top three counting towards the first page. The page controls and the number of entries are always visible, and you no longer have to scroll inside the ranking card.
+
+> Found a bug or something that looks off? [Report it here](https://wya.tf/dashboard/bugreport). We hope you enjoy the event, and happy holidays from wya.tf.
+
 ## 2.0.0 | 2026-12-06 | release
 
 > **wya.tf 2.0 is here.** This is a full release, not just an update: a rebuilt dashboard, fully separate alias profiles, sections you can fill with anything, a new music player look, new cards, the **Developer Portal** (beta) and much more. Read the sign-in note at the bottom first.
