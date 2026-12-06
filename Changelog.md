@@ -1,5 +1,53 @@
 # Changelog
 
+## 2.2.0 | 2026-12-06 | update
+
+> **A new dashboard.** A collapsible sidebar, a search with Ctrl/Cmd + K, a mobile dock, rebuilt pages everywhere and a calmer Discord status card. Plus new legal pages, a **Donate** page with the Mythic Donator badge and new Bug Hunter colours.
+
+### New dashboard frame
+- The **sidebar** can be collapsed to a slim icon bar with the arrow at the top. wya.tf remembers your choice, and the page no longer flashes when it loads
+- **Search and commands:** press **Ctrl/Cmd + K** to jump to a page, switch the theme, collapse the sidebar, open the changelog, restart the tour or open one of your own links
+- The **account menu** (bottom left) lets you switch between up to **3 accounts**, change the **theme** between dark and light, repeat the tour and sign out
+- **On your phone** the sidebar becomes a drawer and a dock at the bottom gives you Overview, Links, Customize, Analytics and More
+- On a normal screen every page now fits **exactly into one window**. Cards scroll inside themselves instead of the whole page
+
+### Pages
+- **Overview:** page views for 7 or 30 days, today, best day, clicks and click rate, a setup checklist, tabs for top links, sources and countries, shortcuts, and buttons to copy your link or show its QR code
+- **Links:** tap a platform to add it fast, search your list, filter by All, On or Hidden, drag to sort, and switch between your main profile and your aliases
+- **Analytics:** 7, 14 or 30 days, as a trend or daily values, with sources, links, weekdays and clicks per view
+- **Customize:** three columns with sections, panel and a live preview, plus search, undo and redo and a save bar
+- **Settings:** a list of sections on the left that you can collapse. Security is now laid out in two columns
+- **Notifications:** tabs, groups for "New" and "Earlier", a "Right now" card for account, verification, warnings and security, and the preferences. The link `#preferences` jumps straight to them
+- **Verification and Bug report:** the form and your requests sit side by side, and your new request is highlighted after you send it
+
+### Legal pages
+- Terms, Privacy and the other legal texts share one frame: a numbered **table of contents** that marks where you are, a **reading progress** bar, **related pages** and a print view. Old links to sections keep working
+- The **Privacy Policy** is much more detailed. It now explains account and security data, sign-in sessions, comments, notifications, reports and bans, promo codes and events, the Developer Portal, our Discord server and bot, and technical logs
+- New sections in the **Terms**: "Comments and reactions" and "Developer portal, API and connected apps"
+- Last updated: December 6, 2026
+
+### Donate
+- New page [wya.tf/donate](https://wya.tf/donate), linked in the footer
+- Support wya.tf with **SOL, ETH, USDC, USDT or BTC**. Send your payment, paste the transaction hash on the page, and we check it on the chain
+- Every payment can only be claimed once
+- Donors get the mythic **Donator** badge right away
+
+### Badges
+- The **Bug Hunter** badge now comes in four colours: red, blue, purple and green
+
+### Discord status card
+- The status bot in our Discord server was rebuilt. It shows one live card, opens one report per outage and answers with a single "Fixed" message when everything runs again
+- If a service drops out again soon after, the same report is reopened instead of a new one
+
+### Bug fixes
+- Fixed rows in **Settings → Aliases** being wider than their card on a phone, and menus that opened off screen or under the dock
+- Fixed a bar on the Overview, a bar on promo codes and the tour progress bar that did not show up
+- Fixed the **Account suspended** page cutting off appeals
+- Fixed the sideways scroll on the admin pages on small screens
+- Fixed a case where choosing "Admin panel" in the owner menu could show the wrong content
+
+> Found a bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
 ## 2.1.0 | 2026-12-06 | update
 
 > **Christmas Event 2026 is here.** For the first time, wya.tf has a seasonal event: a winter look across the site, an advent calendar with 24 doors and a mythic badge that can only be claimed this year.
@@ -117,250 +165,3 @@ The leaderboard now shows exactly **10 places per page**, with the top three cou
 - **Important:** if you are signed in already, **sign out normally on wya.tf and sign in again**. After that you are signed in on all subdomains
 
 > Found a bug? [Report it here](https://wya.tf/dashboard/bugreport)
-
-## 1.1.5 Beta | 2026-12-03 | update
-
-> Cards got a big upgrade: a new **card picker** with search, a **live preview** and two looks for every card. Plus promo codes, a calmer status bot, a cleaner Help Center and a new footer. Try it in [Customize → Cards](https://wya.tf/dashboard/customize#cards).
-
-### Cards
-- New **card picker** with a search field and categories like Video & Streaming, Gaming, Communities and More
-- Cards you already have on your page are greyed out
-- Pick a card, enter your link or username and see a **live preview** before you save
-
-![The new card picker](/assets/cards.png)
-
-- Every card now has two looks: **Small** (picture, name and one line) and **More details** (followers, posts, live status and more)
-- The preview shows both looks exactly like they appear on your page
-
-![Live preview of a card](/assets/preview-card.png)
-
-- New cards: **itch.io**, **Letterboxd** and **Website** (favicon, title and description of your site)
-- Cards that can't load data fall back to a simple card with logo and name
-- Card data is cached for a short time, so your page stays fast
-
-### Promo codes
-- New site: [promo.wya.tf](https://promo.wya.tf). Sign in with your wya.tf account and redeem a code
-- Codes can give **alias tokens**, **badges**, **profile views** or a Discord role
-- Every code can be used once per account
-- New codes appear as a card in the Discord server and show how many uses are left
-
-### Badges
-- New **Developer** badge icons: Green, Blue and C developer. Pick them under [Customize → Badges](https://wya.tf/dashboard/customize#badges)
-
-### New footer
-- The footer is smaller and cleaner: logo, a **System Status** button that opens [status.wya.tf](https://status.wya.tf), and four columns (General, Resources, Contact, Legal)
-- New links for Leaderboard, Changelog, Giveaways and **Redeem code**
-
-![The new footer](/assets/new-footer.png)
-
-### Help Center and legal pages
-- [help.wya.tf](https://help.wya.tf) has been rewritten: **24 articles** with up-to-date info
-- New articles: **Sections**, **Comments**, **Notifications**, **Promo codes** and **API**
-- Updated articles: Password (change your email and download your data), Security, Music uploads, Cards, Badges and Troubleshooting
-- **Terms, Privacy, Copyright, Guidelines, Imprint and Contact** now live on [legal.wya.tf](https://legal.wya.tf), in the same style as the Help Center
-- Old links like `wya.tf/l/terms` and `wya.tf/h/center` forward to the new addresses automatically
-- The leaderboard moved to [wya.tf/leaderboard](https://wya.tf/leaderboard)
-
-### Sign-in on subdomains
-- You can now stay signed in on **help.**, **legal.**, **status.**, **promo.** and the other wya.tf subdomains
-- **Important:** if you are signed in already, **sign out normally on wya.tf and sign in again**. After that, you are signed in on all subdomains too
-
-### Status bot
-- The Discord status bot is much quieter: all services that go down at the same time now share **one report** instead of one message each
-- The report updates itself when services come back, and ends with one short "Fixed" message
-- Fewer false alarms: an alert now needs three failed checks in a row, and none are sent right after an update
-- `@everyone` is only used for a major outage, at most once an hour
-
-### Changelog
-- **Pictures in the changelog**: screenshots now show up here and in the dashboard window. Click a picture to open it in full size
-
-### Bug fixes
-- Fixed aliases that were given to you by the team using up one of your alias tokens
-- Fixed some card pictures not loading
-
-> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
-
-## 1.1.2 Beta | 2026-12-02 | update
-
-> Your badges can now look the way you want. Pick another **icon** for a badge in [Customize → Badges](https://wya.tf/dashboard/customize#badges). Plus: two-factor authentication is now complete.
-
-### Badge icons
-- Some badges now come with several icons to choose from
-- Under the badge there is a new **Choose icon** section that opens and closes
-- Every icon has a **live preview**, big and small, exactly like it looks on your page. Animated icons move in the preview too
-- One click picks an icon, **Default** brings the normal one back
-- Your pick shows on your page next to your name, in the badge card, in the badge window and next to your name in comments
-- **Verified** has five new icons: Animated verified, Roblox check mark, White verified, Cyan verified and Purple verified
-
-### Two-factor authentication
-- **2FA is now complete.** Before, the second step only protected a few important things and was kept minimal
-- It now covers your whole account, so your authenticator app and backup codes protect every sign-in and every sensitive change
-
-### Improvements
-- Badge pictures are smaller and load faster
-
-> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
-
-## 1.1.1 Beta | 2026-12-02 | update
-
-> wya.tf now has its own **address book**: files, a public API and a live status page, each on its own subdomain. Plus a Discord status bot and real emails from wya.tf. Check it out at [status.wya.tf](https://status.wya.tf).
-
-### Subdomains
-- **cdn.wya.tf** serves files: pictures, fonts, cursors, music, backdrops and the site's own CSS and JS
-- New uploads get a `cdn.wya.tf` address, and every old `wya.tf/media/...` link keeps working
-- Files are cached hard and can be used from any website, so they load fast everywhere
-- **api.wya.tf** is a free, read-only public API: `/v1/status`, `/v1/changelog` and `/v1/leaderboard`, plus `/v1/ping` to check it is alive
-- No key needed. Answers are cached for a few seconds and limited per visitor, so please be kind
-- **status.wya.tf** shows live whether wya.tf, the database, uploads, Discord and the other parts are up
-- The status page updates itself while it is open, no reload needed
-- **help.wya.tf** is the Help Center on its own address, old links forward there
-
-### Status bot
-- A Discord bot keeps **one live status card** in the status channel and edits it every minute, in the same colors and wording as the status page
-- When something goes down, the bot posts an alert and pings everyone
-- When the service is back, the bot replies to both alerts with a short "fixed" message that pings nobody
-- A single failed check is ignored: an alert only comes after two in a row, so no false alarms
-
-### Emails from wya.tf
-- wya.tf now sends its own emails from **no-reply@wya.tf**, in the black and blue wya.tf design with the full logo
-- Replies land in **contact@wya.tf**, copyright and legal questions go to **legal@wya.tf**
-- **Security:** new sign-in on an unknown device, password changed, authenticator app on or off, passkey added or removed, new backup codes
-- **Moderation:** suspension, warning, appeal accepted or denied, suspension lifted
-- **Account:** welcome mail, verification approved or rejected, address changed, Discord or Yapin’ connected or disconnected, and a goodbye mail when an account is deleted
-- Sign-up, recovery and confirmation codes use the same design
-- Flood protection: the same mail never goes out twice within 10 minutes, and nobody gets more than 12 mails an hour
-- Contact, Help, Copyright and Imprint pages now show the new addresses
-
-### Account
-- **Change your email address** in [Settings → Account](https://wya.tf/dashboard/settings#account). Enter your password and the new address, then confirm with a 6-digit code we send to the new one
-- Your old address gets a warning mail, your other devices are signed out and the change shows in your security log
-- **Download your data**: your account, links, aliases and page settings as one JSON file
-
-### Improvements
-- The logo in emails now loads reliably: one picture with the full logo, served from `cdn.wya.tf`
-- Email logos stay sharp on high resolution screens
-- Sign-in and security mails say which device was used
-
-### Bug fixes
-- Fixed the email logo not showing in some mail apps
-
-> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
-
-## 1.1.0 Beta | 2026-12-02 | update
-
-> Your visitors can finally talk back. Every page now has a **comment window**, plus likes and dislikes. Turn them on in [Customize → Likes & comments](https://wya.tf/dashboard/customize#feedback).
-
-### Comments
-- New comment window in one corner of your page, opens upwards or downwards from the button
-- Reply to comments, with **Show / Hide replies** so long threads stay tidy
-- Heart a comment to show some love
-- Sort by **Newest first**, **Oldest first** or **Most liked**
-- Pin one comment to the top of your page
-- Edit your own comments after posting
-- Badges show next to names, the same ones the person shows on their own page
-- Only you and the wya.tf owner can pin comments or delete other people's. Everyone can delete their own
-- Only signed-in people can comment, with a limit of 280 characters and a short cooldown against spam
-- If your music player sits in the same corner, the comments move to the next free one
-
-### Feedback
-- **Like and dislike** buttons in the footer of your page
-- Press the same button again to take your vote back
-- You can't rate your own page
-- Switch likes and comments on or off separately
-
-### Display name
-- New **Hide display name** option: only your @handle shows on your page
-- Your badges then sit cleanly above the handle
-
-### Improvements
-- Comments and reactions stay hidden on private or banned pages
-- Comment window is mobile friendly and respects reduced motion
-
-### Bug fixes
-- Fixed pinning and deleting comments being possible for team ranks on pages that aren't theirs
-
-> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
-
-## 1.0.0 Beta | 2026-12-02 | update
-
-> Tags are now **skills**. Show off your tech stack on your profile with [skills](https://wya.tf/dashboard/customize#badges).
-
-### Skills
-- **203 developer skills** with official logos and brand colors, from React and Python to Docker and Unity
-- Sorted into 9 categories: Web, Languages, Backend, Data, AI, DevOps, Apps, Game dev & design and Tools
-- Search across all categories at once
-- Pick up to 10 skills; each one opens its official website
-- Missing from the list? Add your own with a custom name and any icon from Iconify
-
-### Improvements
-- Skill logos now load reliably, even on servers with a read-only disk
-- The skill picker shows its categories as clean sections, like the link picker
-
-### Bug fixes
-- Fixed the layout of the music card inside the profile card
-- Fixed the scrolling frame on the alias tab when you only have one alias
-- Fixed leave and arrival messages being sent twice on Discord
-- Fixed custom labels on links not working
-
-> Found another bug? [Report it here](https://wya.tf/dashboard/bugreport)
-
-## 0.9.0 Beta | 2026-12-01 | release
-
-**wya.tf is live.** The first public beta of your free link in bio: one clean page for all your socials at `wya.tf/you`. No plans, no ads, no card.
-
-### Your page
-- Claim your own address: `wya.tf/yourname`
-- Name, picture, bio and a typewriter line
-- Four page layouts
-- Backdrop with an image or a short video
-- Your own font, mouse cursor and click sound
-- Visual effects, cards and sections
-- Live updates: changes you save show up on open pages right away
-- The Last.fm card is gone: Last.fm moved its API behind Pro, so we had to remove it. Last.fm still works as a normal link.
-
-### Links
-- Real brand icons for all the big platforms: Discord, Instagram, X, TikTok, YouTube, Twitch, Spotify, GitHub, Steam, Roblox and more
-- Crypto wallets: one click copies the address
-- Safe outbound links: visitors get a notice before they leave wya.tf
-- Drag and drop to sort your links
-
-### Music
-- Background music player with several songs per page
-- Lyrics support, play/pause, skip and volume
-- Upload your own songs
-
-### Cards
-- **Discord:** live status, activity and what you are listening to
-- **Last.fm:** now playing and recent tracks
-- **Steam:** level, games and hours
-- **Valorant:** rank and recent matches
-- Spotify, TikTok and Roblox previews
-
-### Accounts and security
-- Sign up with email, or log in with Discord or Yapin’
-- Two-factor authentication with an authenticator app and backup codes
-- Passkeys for passwordless login
-- Device overview and password strength check
-- Password change and recovery by email
-
-### Community
-- **Verified** badge and more badges: Owner, Staff, Developer, Partner, Helper, Contributor, Bug Hunter, Early Supporter and Server Booster
-- Server Booster badge and badge roles synced with the Discord server
-- Leaderboard of the most viewed pages
-- Aliases: extra addresses for one page
-- Notifications and a Help Center
-
-### Dashboard
-- Overview, analytics for views and link clicks, and a link manager
-- Settings for address, visibility, connections, security and account
-- QR code for your page
-- Bug reports and verification requests
-
-### Under the hood
-- Runs on its own domain **wya.tf**
-- Uploads are stored safely on Backblaze B2
-- Accounts live in Supabase
-- Fixed missing icons in the music player
-- Automatic update notice for open tabs after a new version goes live
-
-> This is a **beta**. Things can still change or break. Found a bug? Report it in **Settings → Verification & bugs**.
