@@ -1,5 +1,84 @@
 # Changelog
 
+## 2.0.0 | 2026-12-06 | release
+
+> **wya.tf 2.0 is here.** This is a full release, not just an update: a rebuilt dashboard, fully separate alias profiles, sections you can fill with anything, a new music player look, new cards, the **Developer Portal** (beta) and much more. Read the sign-in note at the bottom first.
+
+### Dashboard and overview
+- The **Overview** is new. Switch between **7 and 30 days**, see how your views compare with the week before, and hover the chart for exact numbers
+- New **Top countries** (with flags) and **Top sources** show where your visitors come from
+- Long lists (Notifications, Analytics, Security devices and more) now **scroll inside their card** instead of stretching the whole page
+- Big numbers are shorter everywhere: **1.2K, 15K, 1.5M, 2.5B**
+- Tooltips no longer get cut off at the edge of a card and work with the keyboard and on touch
+
+![The new overview](/assets/overview.png)
+
+### Aliases are now real profiles
+- An alias set to **Own page** is now a completely separate profile with its **own links and its own bio**
+- When you switch an alias to Own page, you choose what to start from: your main page, another alias or an empty page
+- New **Links** button on every alias, and a profile switcher in the sidebar that shows which profile you are editing
+- Changes to an alias page show up live on open copies of it
+- Aliases given to you by the team no longer use up one of your alias tokens
+
+### Customize
+- **Skills**, **Links** and the **Music player** can now each be moved into a section
+- Sections can be a glass card or **outside the card** (no frame), and links can sit inside your main card
+- **Music card in every layout**: in the main card, in a corner dock and inside a section. Long titles no longer break and the seek bar and volume are no longer squeezed
+- A text colour you pick is now used exactly as picked (white stays white)
+- If you save in one tab, your other open tabs notice. A clean tab reloads itself, a tab with unsaved changes warns you first
+
+### Lyrics design
+- Pick one of **five lyrics designs** under Customize → Music: **Classic**, **Focus**, **Karaoke**, **Scroll** and **Ticker**
+- A player in a corner always shows the small ticker
+- Audio, cover, title, artist and lyrics are saved separately for every song
+
+![Choose your lyrics design](/assets/lyricsdesign.png)
+
+### Cards
+- New **Chess.com** card: title, ratings, win/loss record and your latest games
+- The card picker with search, a live preview and the **Small** and **More details** looks stays, and works for every card
+- Followers, views and other counts on cards use the new short number format
+
+![The card picker](/assets/cards.png)
+
+![Live preview of a card](/assets/preview-card.png)
+
+![The Chess.com card](/assets/chesscard.png)
+
+### Developer Portal (beta)
+- New site: **create.wya.tf**. Create apps with **Log in with wya.tf**, get API keys for your own data, set up webhooks and try everything in the API Explorer
+- Rebuilt like a real developer portal: top bar, left menu, an app switcher, Applications with search, sorting and small or large tiles, and the pages General Information, OAuth2, Webhooks and Insights
+- Upload your **app icon** as a picture. No address needed
+- Add and remove **redirect addresses** one at a time, each change saves right away
+- A bar warns you about unsaved changes
+- **This is a beta.** Features, endpoints and limits can change or break without notice, so don't build anything critical on it yet
+- New documentation at **docs.wya.tf**: Developers (Concepts, Build a stats bot, Receive webhooks, Troubleshooting, Go-live checklist and more) and plain **Guides** for everyone (Get started, Usernames and visibility, Links, Customize, Cards and sections, Music and uploads, Analytics and leaderboard)
+
+### New look
+- A new **navbar**, a white **logo** everywhere and a calmer **footer** with a System Status button
+- The animated background wave is gone. One still picture now replaces it, so pages feel lighter
+- The **home page** has a new hero, the top 10 pages next to the claim box, a FAQ and live previews
+- New **Status**, **Features** and **Compare** pages. The status page now also checks the platforms behind the cards
+- Footer, Help Center, legal pages and docs got a slimmer bottom bar and matching top bars
+
+![The new footer](/assets/footer.png)
+
+### Comments, speed and files
+- **Comments** open much faster. They load in pages of 30 with a "Show more comments" button, and the window and replies now open with smooth animations
+- Profile pages load a stylesheet about **half the size** of before
+- Uploaded pictures, music and videos are now delivered through **cdn.wya.tf**. Old links keep working, and audio can be skipped through and resumed
+
+### Promo codes, badges, Help Center (from 1.1.5, still here)
+- Redeem codes on **promo.wya.tf**
+- Developer badges in green, blue and C
+- Help Center on **help.wya.tf** and legal pages on **legal.wya.tf**
+
+### Sign-in on subdomains
+- Your sign-in now works on **help.**, **legal.**, **status.**, **promo.**, **create.** and **docs.**
+- **Important:** if you are signed in already, **sign out normally on wya.tf and sign in again**. After that you are signed in on all subdomains
+
+> Found a bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
 ## 1.1.5 Beta | 2026-12-03 | update
 
 > Cards got a big upgrade: a new **card picker** with search, a **live preview** and two looks for every card. Plus promo codes, a calmer status bot, a cleaner Help Center and a new footer. Try it in [Customize → Cards](https://wya.tf/dashboard/customize#cards).
