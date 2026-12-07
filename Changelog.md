@@ -1,5 +1,50 @@
 # Changelog
 
+## 2.3.0 | 2026-12-07 | update
+
+> **Faster, clearer and more Christmas.** Smoother profiles and home page, new Features, Compare and Leaderboard pages, a Badge guide, new rules for verification and a card for banned accounts.
+
+### Speed
+- Profiles with a **video background** are much smoother, especially with blur. The video is now drawn small and stretched, so the browser no longer has to blur every frame at full size
+- Glass cards, the footer and the home page no longer redo their blur on every frame. They look the same but run noticeably lighter
+- Snowfall and profile effects (like the aurora) use less power, and the cursor effect is lighter too
+- The **click-to-enter** screen opens smoothly. Page, video and music start after the first frames of the animation
+
+### Christmas Event
+- Every door of the **advent calendar** now has its own winter design: frost, ember, pine, aurora, night, berry and gold for the finale. Some doors are wider
+- An animated **Santa hat** sits on every logo while the winter theme is on
+- Once you claimed your Christmas 2026 badge, its card on the event page disappears
+
+### Badges
+- New help page **help.wya.tf/badges**: how badges work, how to get them and every built-in badge in display order, sorted by rarity
+- New automatic badge **Badge Collector**: you get it when you own 5 or more other badges
+- Helpers no longer count as team on the Team page. They have their own "Helpers" card
+
+### Verification
+- The rules are now clearer and listed on [help.wya.tf/verified](https://help.wya.tf/verified) and in the form: **1,000 followers** on one platform (Twitch and Kick count now), an account at least **7 days old**, a public page, a line in your bio, a screenshot, no active ban, and a **14-day wait** after a declined request
+
+### Banned accounts
+- The public page of a banned account now shows a simple card: picture, @username, shown badges, views and "Banned". No bio, links, comments or reason
+- **A permanent ban that is not lifted deletes the account after 30 days.** A lifted ban or an accepted appeal deletes nothing. Timed bans never delete an account. You are told about the deletion date on your suspended page, by notification and by mail
+
+### New pages
+- **Features** ([help.wya.tf/features](https://help.wya.tf/features)): a new layout with a mock profile, numbers, three chapters and "Five habits of a page that works", each with sources
+- **Compare** ([help.wya.tf/compare](https://help.wya.tf/compare)): price cards, "Which one fits you?", a feature table by Price, Look, Content and Data, and details with sources and a check date for every service. Linktree prices are updated to $8, $15 and $35
+- **Leaderboard** ([wya.tf/leaderboard](https://wya.tf/leaderboard)): a header with the top score, the number of pages and your own rank, one bar for "Rank by" and "Period", and score bars relative to #1
+
+### Dashboard
+- Unsaved Customize changes now **follow you around the dashboard**. A bar lets you review, save or discard them from any page
+
+### Status
+- The status page checks every service **every 12 minutes**. The Discord live card shows the same checks
+
+### Bug fixes
+- Fixed the status badge (online, idle, do not disturb) on your **Discord card** dropping below the avatar
+- Fixed the two small dots of the **mood bubble** lying on top of the picture. They now lead to it, for circle, rounded and square pictures
+- Fixed several smaller things in the admin and helper panels
+
+> Found a bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
 ## 2.2.0 | 2026-12-06 | update
 
 > **A new dashboard.** A collapsible sidebar, a search with Ctrl/Cmd + K, a mobile dock, rebuilt pages everywhere and a calmer Discord status card. Plus new legal pages, a **Donate** page with the Mythic Donator badge and new Bug Hunter colours.
