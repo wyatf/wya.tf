@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.4.0 | 8 Dec 2026 | update
+## 2.4.0 | 2026-12-08 | update
 
 > Apple emojis everywhere, editable skills, a playable song on the home page and a smoother winter event.
 
