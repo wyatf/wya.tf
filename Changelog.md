@@ -1,5 +1,54 @@
 # Changelog
 
+## 2.4.0 | 8 Dec 2026 | update
+
+> Apple emojis everywhere, editable skills, a playable song on the home page and a smoother winter event.
+
+### Apple emojis
+Emojis now look the same on every device. Profiles, bios, cards and the dashboard all show the Apple style, whether you're on Windows, Android or Linux.
+
+### Home page
+The Features page is gone. Its highlights now live right on the home page, in three live previews you can try without signing up:
+- **Interactive sound**: a playable demo song with a real player, synced lyrics, seek bar and volume control.
+- **Live Discord presence**: your real status and activity, straight from Discord.
+- **Link safety**: the heads-up visitors see before a link leaves wya.tf.
+
+![New features](/assets/new-features.png)
+
+### Profile widgets
+The home page now shows real, live widget cards for Discord, Spotify, Twitch, Chess.com, Minecraft and more.
+- The Minecraft card now shows a real **3D head**, and the preview in the editor updates instantly when you switch between 3D head, 3D skin and headshot.
+- Fixed the country flag showing up several times on a card.
+
+![Profile widget preview](/assets/profile-widget-preview.png)
+
+### Skills
+- You can now **edit your skills** after adding them, no more deleting and re-adding.
+- Around 200 new brand and tech icons to pick from.
+- New player look: **Auto** picks the best style for your profile, and **Outline** gives the player a clean outlined look.
+
+### Layouts
+- The **Minimal** layout now uses the **Bare** material, so your profile sits directly on the background without the glass box.
+- **Auto** sizing keeps media at its real proportions (1:1 stays square).
+
+### Uploads
+- The **upload file limit is gone**. Add as many files as you need.
+- GIF and video backgrounds load and play more smoothly.
+- Fixed uploads getting stuck on "Finish your current upload first".
+- Fixed adding a Spotify track list getting stuck.
+
+### Compare and leaderboard
+- The comparison page now shows pricing for competitors only where it's clearly stated.
+- The leaderboard now ranks **All time** only.
+
+### Winter event
+`/winterevent` now fits on one screen.
+
+### Smaller fixes
+- Shorter, clearer error messages when picking a username.
+
+> Found a bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
 ## 2.3.0 | 2026-12-07 | update
 
 > **Faster, clearer and more Christmas.** Smoother profiles and home page, new Features, Compare and Leaderboard pages, a Badge guide, new rules for verification and a card for banned accounts.
