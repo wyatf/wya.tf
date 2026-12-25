@@ -1,5 +1,97 @@
 # Changelog
 
+## 4.1.0 | 2026-12-25 | new | Website
+
+{gradient:violet}4.1 brings Wyld, our own Minecraft website, plus Partners, a new changelog, link previews for every page and a lot of polish.{/}
+
+### Wyld
+
+- {pill:green}New{/} [**Wyld**](https://minecraft.wya.tf): skins, servers, capes and player profiles for Minecraft, in the wya.tf style. Search by name and get suggestions while you type.
+- **Skins:** real skins of real players with tags, charts and saved skins. Every skin has a 3D figure you can turn 360°, with standing, sneaking, walking, capes and elytra.
+- **Servers:** a city where every tower is a real server. Add any address in the search to list it. Each server has a page with player graphs, record, uptime and hearts.
+- **Capes:** all 53 official capes with name, year and how to get them, plus the wya.tf cape, which now moves with twinkling stars and a shooting star.
+- **Profiles:** name history, skin history, capes, locator bar colour, commands, related players and sharing. Hover a skin or cape to try it on the 360° figure. Follow players and see Followers and Following.
+- **Names:** search shows everyone who ever had a name. Names show as taken, banned, maybe free or free, with a countdown for banned ones. Use {glow:blue}Refresh name{/} on your dashboard to update a new name everywhere at once.
+- **15 badges** next to the name, most of them automatic: Owner, Team, Mojang Crew, {mark}Verified{/}, Donator, Pioneer, Trendsetter, On Fire, Cape Collector, Shapeshifter, Rare Name, Legend, Partner, Alpha and <:bughunter:1577049499283497040> Bug Hunter.
+- **Dashboard and Account:** overview with login streak, views, likes and a calendar. Choose one of 10 banners and colours, About me, up to 8 links, country and favourite server. Decide who sees last online, activity and follower lists, and hide old names, skins, capes or badges.
+- Sign in with up to **3 Minecraft accounts** and switch between them. Every profile is always findable. If you hide an old name, searching it shows a “Hidden player” card.
+- **Wyld Client:** sign in from the client, like with Discord. You see who asks and what they may read.
+- **Legends:** Technoblade and Notch have their own About text, colours and Media with the official YouTube previews.
+- Minecraft widgets on your wya.tf page use Wyld data now, with badges, followers, likes and recent skins for players, and rank, hearts, record and a 24-hour graph for servers.
+- Read more in the [Help Center](https://help.wya.tf).
+
+### Partners
+
+- {pill:green}New{/} [**partners.wya.tf**](https://partners.wya.tf): discover projects we work with. The newest partner is on top, search by name, bio, genre or owner, sort and open a random partner.
+- Every partner has a page with banner, picture, badges, genres, links as logos, up to 12 images and videos and “Similar partners”.
+- Owners edit their partner page. Changes go live after approval, with old and new side by side.
+- The partner owner gets the Partner badge automatically.
+- New **Partner** Profile Widget: enter the project name and it shows the real partner card.
+- Partners are in the navbar and the footer.
+
+### Changelog
+
+- The [changelog page](https://wya.tf/changelog) is new: big version on the left, a glass card on the right, tabs per area, filters, search and “Copy link” for every release.
+- Animated text formats like {shimmer:violet}shimmer{/}, {glow:green}glow{/}, {gradient:sunset}gradient{/}, {pill:red}pill{/}, {key}key{/} and {spoiler}spoiler{/}, and Discord emojis <:verified:1577049733677973615> <:upvote:1577049831182966894> <:downvote:1577049919116546148>.
+- The “What’s new” pop-up shows all of it as well.
+
+### Profile
+
+- {pill:gold}New{/} **Past usernames:** a clock on your profile opens every old name and how long you used it. Turn it off under Customize → Layout (accounts older than 7 days).
+- Turn **Followers** and **Likes** off under Customize → Layout. Hidden lists are hidden for everyone.
+- **Parallax** now tilts the whole card in 3D towards your pointer, with Intensity and Invert.
+- Followers, Following and Likes on Wyld and wya.tf look and work the same.
+
+### Link previews and Google
+
+- Every shared link has its own preview image. Profiles show avatar, name, bio, badges and views. The status page and the changelog show their latest state. Your own share settings still win.
+- Cleaner titles in previews, without “- wya.tf”.
+- Every site (wya.tf, Help, Legal, Partners, Wyld) has its own sitemap, so Google finds the right pages in the right language.
+
+### Accounts
+
+- **Create a new account** straight from “Add account”. It joins your account menu at once.
+- Owners can sign in with up to 10 accounts.
+- **Bot accounts:** the new Bot badge marks official bots.
+- The top right of the dashboard is tidier: View page, Profile and your account. Help center, Support, Notifications and Settings moved into the account menu.
+- The “Confirm it’s you” and security check opens in the middle of the screen and can be cancelled.
+
+### Profile Widgets
+
+- Full rows count as 2 and half rows as 1, so Card and Bottom hold 4 each. New widgets are added as half rows when only one spot is free.
+- New widgets land in “Your widgets” first, and you place them yourself.
+- Scrolling text runs faster and never clips at the end, also on Discord game and song titles.
+- Glass material is clearer, without a grey edge.
+- The **Enter screen** switches itself on when your page has a song or a video background.
+
+### Improved
+
+- “Last seen” counts in seconds, minutes, hours, days, weeks, months and years, and keeps counting on an open page.
+- A big drop in downloads from Backblaze. Uploads stay on the server after the first load, so pages are faster.
+- Images from your own Backblaze bucket show up even when ours has reached its daily limit.
+- The server warms up before the first visitor and shows older data at once, so nobody waits for the database.
+- Minecraft head, figure and skin drawing is faster.
+
+### Removed
+
+- The welcome tour.
+- The switch “Show me in the search” on Wyld. Every profile is always findable, but old names can be hidden.
+
+### Fixes
+
+- Uploads of songs, backgrounds and badges no longer fail with “Some pieces went missing”.
+- Authenticator app and passkeys can be added when only email codes are on. Errors in settings are visible again.
+- The Enter screen is always visible and no longer stays black. Top-10 previews on the home page no longer stay black.
+- Layout page: theme, material and card options react again.
+- The account menu cards no longer flicker when you move the mouse. The theme switch plays the iris animation in the dashboard too.
+- GitHub shows the latest data or name and picture when its limit is reached.
+- The Discord server card shows the green online dot again.
+- The changelog no longer shows a release twice.
+
+{reveal}Thank you for being part of wya.tf.{/}
+
+<:bughunter:1577049499283497040> Found a bug? [Report it here](https://wya.tf/dashboard/bugreport)
+
 ## 4.0.0 | 2026-12-22 | new | Website
 
 {gradient:blue}4.0 is the biggest update since the relaunch.{/} Profile Widgets, several profiles per account, a new account area, a ticket-based support system, a new home page and a rebuilt Discord server, plus a lot of polish everywhere.
